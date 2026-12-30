@@ -28,10 +28,10 @@ Caregiver Unit - receives this information and checks the distance from a define
 - LoRa Wireless Comm.
 - Used to pass on the location info. between the patient and caregiver unit.
 - Three Level Geo-fencing
-  Zone Distance from Ref pt
-  SAFE 0-200m
-  WARNING 200-500m
-  EMERGENCY >500m
+- Zone Distance from Ref pt
+- SAFE 0-200m
+- WARNING 200-500m
+- EMERGENCY >500m
 - Direction and Distance Info.
   Distance, direction and angle are worked out relative to some pre-defined ref. point.
 - Caregiver Dashboard
@@ -41,12 +41,12 @@ Caregiver Unit - receives this information and checks the distance from a define
 - Languages - Embedded C/C++
 - Wireless Comm., Geo-fencing, Web Dashboard Dev.
 # 6. Project Development
-This was a proto-type involving all the above aspects – hardware, comm. with GNSS, LoRa data transfer, geo-fence calcs and the dash-board dev.
-Involves the use of serial comm., module interfacing and receiving of wireless data.
+- This was a proto-type involving all the above aspects – hardware, comm. with GNSS, LoRa data transfer, geo-fence calcs and the dash-board dev.
+- Involves the use of serial comm., module interfacing and receiving of wireless data.
 # 7. Project Status
-This is an academic team project.
-This repo is to document the design and build.
-It is a proto-type and has not been clinically validated.
+- This is an academic team project.
+- This repo is to document the design and build.
+- It is a proto-type and has not been clinically validated.
 # 8. Future Improvements
 - Better location accuracy.
 - Add wearables.
@@ -54,9 +54,9 @@ It is a proto-type and has not been clinically validated.
 - More efficient power usage.
 - Dash board improvements.
 # 9. Project Information
-Project: NeuroTrack – Amnesia Patient Monitoring System
-Institution: Amrita Vishwa Vidyapeetham
-Project Type: Academic Team Project
+- Project: NeuroTrack – Amnesia Patient Monitoring System
+- Institution: Amrita Vishwa Vidyapeetham
+- Project Type: Academic Team Project
 
 ---
 
