@@ -1,4 +1,4 @@
-# neurotrack-patient-monitoring
+# Neurotrack-Patient-Monitoring
 Team-developed embedded patient-monitoring prototype using GNSS tracking, LoRa communication, geofencing and caregiver alerts.
 
 # 1. Project Overview
